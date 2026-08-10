@@ -1,0 +1,327 @@
+\documentclass[a4paper]{article}
+    \usepackage{fullpage}
+    \usepackage{amsmath}
+    \usepackage{amssymb}
+    \usepackage{textcomp}
+    \usepackage[utf8]{inputenc}
+    \usepackage[T1]{fontenc}
+    
+    \usepackage{xcolor}
+    \usepackage[
+        colorlinks=true,
+        urlcolor=blue,
+        linkcolor=blue,
+        citecolor=blue
+    ]{hyperref}
+    \usepackage[left=2cm, right=2cm, top=2cm]{geometry}
+    \usepackage{longtable}
+    \textheight=10in
+    \pagestyle{empty}
+    \raggedright
+
+    %\renewcommand{\encodingdefault}{cg}
+%\renewcommand{\rmdefault}{lgrcmr}
+
+\def\bull{\vrule height 0.8ex width .7ex depth -.1ex }
+
+% DEFINITIONS FOR RESUME %%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\area} [2] {
+    \vspace*{-9pt}
+    \begin{verse}
+        \textbf{#1}   #2
+    \end{verse}
+}
+
+\newcommand{\lineunder} {
+    \vspace*{-8pt} \\
+    \hspace*{-18pt} \hrulefill \\
+}
+
+\newcommand{\header} [1] {
+    {\hspace*{-18pt}\vspace*{6pt} \textsc{#1}}
+    \vspace*{-6pt} \lineunder
+}
+
+\newcommand{\employer} [3] {
+    { \textbf{#1} (#2)\\ \underline{\textbf{\emph{#3}}}\\  }
+}
+
+\newcommand{\contact} [3] {
+    \vspace*{-10pt}
+    \begin{center}
+        {\Huge \scshape {#1}}\\
+        #2 \\ #3
+    \end{center}
+    \vspace*{-8pt}
+}
+
+\newenvironment{achievements}{
+    \begin{list}
+        {$\bullet$}{\topsep 0pt \itemsep -2pt}}{\vspace*{4pt}
+    \end{list}
+}
+
+\newcommand{\schoolwithcourses} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+    \vspace*{5pt}
+}
+
+\newcommand{\school} [4] {
+    \textbf{#1} #2 $\bullet$ #3\\
+    #4 \\
+}
+
+% END RESUME DEFINITIONS %%%%%%%%%%%%%%%%%%%%%%%
+
+    \begin{document}
+    \vspace*{-40pt}
+
+    
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     Profile
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  \vspace*{-2pt}
+  \begin{center}
+    {\Huge \scshape {Tushar Bhardwaj}}\\
+    \vspace*{2pt}
+    
+    \vspace*{2pt}
+    \href{mailto:tusharbhardwaj.it@gmail.com}{tusharbhardwaj.it@gmail.com} | \href{tel:+91 97602-82812}{+91 97602-82812} | Gurgaon, India\\
+    \vspace*{2pt}
+    \textbf{\href{https://leetcode.com/tushar\_bhardwaj/}{LeetCode | }}\textbf{\href{https://github.com/strangerDevloper}{GitHub | }}\textbf{\href{https://www.linkedin.com/in/tusharbhardwaj0001/}{Linkedin}}\\
+  \end{center}
+
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %
+    %     Summary
+    %
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    % \header{Summary}
+    % \vspace{2mm}
+    % \textbf{Backend Developer / Solution-Oriented Engineer} with 3 years of experience building \textbf{scalable backend systems} using \textbf{Python} and \textbf{Node.js}. I enjoy designing \textbf{event-driven, serverless, and microservice architectures} that handle real-world complexity at scale.\\
+    % \vspace{2mm}
+    % I have hands-on experience with \textbf{AWS, PostgreSQL, and Apache Superset}, building solutions with open-source tools like \textbf{Flowise} and \textbf{OpenFGA}. I focus on clean, reliable, and high-performance systems, and work closely with clients to solve real business problems.
+
+    % \vspace{4mm}
+
+\header{Summary}
+    \vspace{2mm}
+%     \textbf{Backend Developer / Solution-Oriented Engineer} with 3 years of experience 
+%     building \textbf{scalable backend systems} using \textbf{Python} and \textbf{Node.js}, 
+%     with a strong focus on \textbf{Event-Driven} and \textbf{Serverless Architectures}.\\
+%     \vspace{2mm}
+%     I've delivered across \textbf{analytics, OTT streaming, and operational tooling} — 
+%     architecting systems like a batch pipeline processing \textbf{1.4M+ weekly events} 
+%     (AWS Lambda, SQS, EventBridge) and a notification service with \textbf{99.9\% uptime}. 
+%     I translate real business needs into reliable systems and have contributed to the 
+%     \textbf{open-source community} through custom Apache Superset plugins.
+%     \vspace{2mm}
+
+\textbf{Backend Engineer / Data Solutions Engineer} with 3+ years of experience building scalable backend systems, data pipelines, and analytics solutions using Python, Node.js, and AWS. Experienced in ETL/ELT workflows, data migration, event-driven architectures, and serverless applications. Built and operated platforms processing 1.4M+ weekly events while collaborating with stakeholders to deliver reporting, analytics, and business intelligence solutions.
+    \vspace{2mm}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %
+    %     Experience
+    %
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+      \header{Experience}
+      \vspace{2mm}
+
+      \textbf{Mrikal Studios}\textbf{ | Software Engineer} \hfill Gurgram | March 2023 - Present\\
+          \vspace{-3mm}
+\begin{itemize} \itemsep -3pt
+\item Designed and delivered a real-time \textbf{Player Dashboard} for \textbf{Stupa Analytics} using \textbf{Event Driven Architecture (EDA)}. Built a flexible solution to support \textbf{multiple racket sports} within a single tool, enabling onboarding of \textbf{5+ new tenants} and improving modularity, scalability, and overall user engagement.  
+
+\item Optimized the underlying OTT streaming platform to handle high concurrency efficiently, applying clean code principles and leveraging \textbf{Factory} and \textbf{Strategy} design patterns. Achieved \textbf{30\% faster response times} and \textbf{reduced system downtime}, enabling reliable real-time streaming.
+
+\item  Played a pivotal role in implementation of \textbf{Event Driven Architecture (EDA)} for an operational tool named \textbf{Medvol}, contributing to solutions based on business use cases, resulting in improved modularity and real-time responsiveness across operational workflows.
+\item Designed and deployed a \textbf{scalable, serverless batch processing system} within the Medvol system to support multiple concurrent ingestion workflows, orchestrated via \textbf{AWS Lambda, SQS and Event Bridge}, handling over \textbf{1.4 million action events weekly}.
+\item Built a \textbf{robust, highly available} and scalable \textbf{notification service} using a \textbf{serverless architecture} (\textbf{AWS Lambda, SNS/SQS}) and \textbf{Novu}, achieving \textbf{99.9\% reliability} across multi-channel alerts (email, SMS, in-app).
+\item  Spearheaded the development of the user service module for the \textbf{Paraspar} product, leveraging advanced backend technologies using \textbf{Serverless Architecture}.
+\item Developed end-to-end data pipelines for ingestion, transformation, validation, and synchronization of operational and analytical data across multiple systems, supporting reporting, analytics, and business workflows.
+\item  Seamless integration of services, including implementing \textbf{Single Sign-On (SSO)} integration on both Superset and Paraspar platforms, ensuring a unified user experience and improved security.
+% \item  Played a key role in the maintenance and evolution of the \textbf{Apache Superset} Analytics Tool, contributing to \textbf{feature enhancements, data ingestion and performance optimisations} to meet evolving business needs.
+\item Delivered \textbf{analytics solutions} using \textbf{Apache Superset}, collaborating with stakeholders to gather reporting requirements, \textbf{translating requirements into technical solutions}, design data ingestion workflows, and provide high-quality datasets for business intelligence and decision-making.
+% \item  Deployed and managed Apache Superset using \textbf{Docker and Helm charts on Kubernetes}, ensuring scalability and streamlined deployments.
+\item Partnered with business stakeholders and clients to define analytics requirements, model data workflows, validate data quality, and deliver reporting datasets supporting operational and strategic decision-making.
+\item Developed custom plugins to integrate \textbf{Ant Design Chart Library} and \textbf{ECharts} into Apache Superset, significantly enhancing data visualization capabilities.
+\item Enhanced Apache Superset by implementing custom Jinja functions, tailoring data models, and strengthening security to support organizational needs.
+% \item  Engaged directly with clients to understand their unique business use cases, \textbf{translating requirements into technical solutions} and custom functionalities within the software products.
+\item Designed and implemented \textbf{ETL/ELT and Data Migration Pipelines}, enabling reliable movement of large-scale data between relational and non-relational systems while ensuring data quality, validation, and minimal downtime.
+% \item  Engineered innovative optimizations resulting in a 10x increase in data migration process from SQL Server to MongoDB, significantly reducing overall project timelines.
+\item Built and orchestrated automated data workflows using \textbf{Prefect}, managing extraction, transformation, validation, and loading processes while improving pipeline reliability and execution efficiency.
+\end{itemize}
+
+\vspace{4mm}
+
+
+% \textbf{Mrikal Studios}\textbf{ | Software Engineer-1} \hfill Gurugram | March 2023 - Present\\
+% \vspace{-3mm}
+% \begin{itemize} \itemsep -3pt
+% \item Played a pivotal role in implementing an Event-Driven Architecture (EDA) for Medvol, aligning solutions with business workflows.
+% \item Led backend development of the user service module for the Paraspar platform using serverless architecture, enhancing modularity and scalability.
+% \item Built CI/CD pipelines using GitHub Actions to auto-deploy AWS Lambda functions, improving delivery speed and reducing manual deployment errors.
+% \item Designed a batch processing architecture for high-volume ingestion and transformation tasks, using Prefect for orchestration and scheduling.
+% \item Engineered Docker-based deployment of Apache Superset with Helm on Kubernetes, enabling one-click provisioning for local and cloud environments.
+% \item Extended Superset with custom plugins (ECharts, Ant Design Charts), Jinja functions, and security model customization to meet enterprise needs.
+% \item Developed infrastructure-as-code scripts and Dockerfiles to automate Superset deployment, reducing onboarding/setup time from hours to minutes.
+% \item Integrated SSO across Paraspar and Superset using Cognito and secure token exchange, providing seamless user authentication.
+% \item Designed and managed robust data migration pipelines from SQL Server to MongoDB, achieving 10x speed improvements with zero data loss.
+% \item Created monitoring dashboards using CloudWatch to visualize system metrics, Lambda execution times, and Superset usage; configured alarms to proactively detect resource exhaustion (e.g., memory, CPU, Lambda concurrency), enabling timely mitigation.
+% \item Actively troubleshot infrastructure and application-level issues, improving uptime and reducing incident resolution time by over 50%.
+% \item Built scripts using Python and Shell for user provisioning via SQS-triggered Lambda functions, reducing manual overhead significantly.
+% \item Regularly interacted with clients to translate business requirements into scalable technical implementations across backend and DevOps layers.
+% \end{itemize}
+
+%       \textbf{Aeonaxy Technologies}\textbf{ | Software Developer} \hfill Remote | January 2022 - February 2023\\
+%           \vspace{-3mm}
+% \begin{itemize} \itemsep -3pt
+% \item  Designed and developed scalable web applications as a founding Software Developer, contributing to both frontend and backend systems.
+% \item  Collaborated closely with stakeholders to understand requirements and implement tailored software solutions.
+% \item  Integrated and worked with open-source technologies such as Flowise, Go Rules, and Apache Superset to enhance product functionality.
+% \item  Actively participated in the decision-making process for technology stack and architectural design to align with business objectives.
+% \item  Optimized system performance and implemented efficient, reusable, and modular code.
+% \end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     Skills
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\header{Skills}
+\vspace{2mm}
+\begin{longtable}{p{4cm}p{12cm}}
+
+Programming Languages &
+\textbf{Python, SQL, Javascript, Typescript, C++} \\
+
+Backend Engineering &
+\textbf{FastAPI, Flask, Node.js, REST APIs, Microservices, Event-Driven Architecture (EDA)} \\
+
+Data Engineering &
+\textbf{ETL/ELT Pipelines, Data Migration, Data Ingestion, Data Validation, Workflow Orchestration, Batch Processing, Analytics Engineering, Prefect} \\
+
+Databases &
+\textbf{PostgreSQL, MongoDB, Google BigQuery, Redis} \\
+
+Cloud \& Serverless &
+\textbf{AWS (Lambda, SQS, EventBridge, ECS, EKS, EC2, Cognito, ECR), Serverless Architecture} \\
+
+DevOps \& CI/CD &
+\textbf{Docker, GitHub Actions, CI/CD, Kubernetes} \\
+
+Analytics \& BI &
+\textbf{Apache Superset, Data Visualization, Business Intelligence, Reporting Solutions} \\
+
+Monitoring \& Logging &
+\textbf{CloudWatch, ELK Stack} \\
+
+Networking &
+\textbf{Load Balancing, WAF, SSL/TLS, Reverse Proxies (Nginx)} \\
+
+Version Control &
+\textbf{GitHub, GitLab, Bitbucket} \\
+
+OS / Environments &
+\textbf{Linux (Ubuntu, CentOS), systemd} \\
+
+\end{longtable}
+\vspace{4mm}
+
+% \header{Skills}
+% \vspace{2mm}
+% \begin{longtable}{p{4cm}p{12cm}}
+% Programming Languages & \textbf{Python, Javascript, Typescript, C++, SQL} \\
+% DevOps / Cloud Tools & \textbf{Docker,GitHub Actions, CI/CD, AWS (EC2, ECS, EKS, Cognito, SQS, Lambda, ECR), Redis}\\
+% Monitoring / Logging & \textbf{Cloudwatch} \\
+% Networking & \textbf{Load Balancing, WAF, SSL, Reverse Proxies(Nginx)} \\
+% Version Control & GitHub, GitLab, Bitbucket \\
+% OS / Environments & Linux (Ubuntu, CentOS), systemd\\
+% Databases & \textbf{PostgreSQL, Google Big Query, MongoDB} \\
+% Frameworks & Flask, FastAPI, NodeJs, React, Celery, Prefect \\
+% \end{longtable}
+% \vspace{4mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %
+    %     Projects
+    %
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+      \header{Projects / Open-Source / Freelancing}
+      \vspace{2mm}
+      {\textbf{Intimate Global}\hfill{\sl NodeJs, Express, TypeORM, React, Typescript, Postgress, AWS }\\
+          \vspace{-3mm}
+     \begin{itemize} \itemsep -3pt
+\item Designed and developed a visa application platform using \textbf{microservices architecture}, improving \textbf{system scalability and fault isolation}.
+\item Enabled users and vendors to initiate visa applications annually for themselves or their relatives through a self-service model.
+\item Implemented \textbf{dynamic visa forms, reducing manual configuration efforts by 60\% and supporting 15+ different visa workflows}.
+\item Built \textbf{role-based access control (RBAC)} to support dynamic creation of user roles and customizable permission assignments, enhancing security and audit compliance.
+\item Integrated \textbf{real-time application tracking}, reducing support queries related to status updates by 40\%.
+\item Developed automated \textbf{email notifications}, improving user engagement and reducing manual communication efforts by 70\%.
+\item Created \textbf{analytics dashboards} that enabled the business team to monitor processing trends, helping \textbf{reduce average application processing time by 35\%}.
+\item Automated \textbf{PO generation for vendors}, streamlining procurement tasks and reducing administrative overhead by 50\%.
+\item Built \textbf{help desk and announcement modules}, improving user satisfaction and ensuring timely dissemination of critical updates.
+     \end{itemize}
+          \vspace*{3mm}
+    {\textbf{Fund Flow Graph Plugin}}\textbf{ | \href{https://github.com/strangerDevloper/fund-flow-graph/}{Link}}\hfill{\sl React, TypeScript, Ant Design Charts, Apache Superset}\\
+    \vspace{-3mm}
+    \begin{itemize} \itemsep -3pt
+\item Developed a custom \textbf{open-source plugin} for the \textbf{Apache Superset} community to enhance native data visualization capabilities.
+\item Successfully integrated the \textbf{Ant Design Chart library} to render interactive and dynamic fund flow visualizations within Superset dashboards.
+\item Designed the plugin to be easily pluggable and reusable, enabling teams to extend Superset without modifying core functionality.
+    \end{itemize}
+          \vspace*{3mm}
+      {\textbf{Motive Funding}}\textbf{ | \href{https://loquacious-froyo-6acd41.netlify.app/}{Link}}\hfill{\sl Solidity, Javascript, Hardhat, BlockChain}\\
+          \vspace{-3mm}
+\begin{itemize} \itemsep -3pt
+\item  Motive Funding is a Web application which is used to fund a campaign using ethereum.
+\item  we can connect our metamask wallet with this application and get all the ethereum for our campaign.
+\end{itemize}
+          \vspace*{3mm}
+%       {\textbf{T-Shirt Store}}\textbf{ | \href{https://github.com/tusharbhardwaj0001/Tshirt-Store-}{Link}}\hfill{\sl NodeJs, Javascript, ExpressJs, MongoDb}\\
+%           \vspace{-3mm}
+% \begin{itemize} \itemsep -3pt
+% \item  T-Shirt Store is a E-commerce Application.
+% \item  It have features like role base access( admin, seller, buyer), Add to Cart feature.
+% \end{itemize}
+%           \vspace*{3mm}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %
+    %     Education
+    %
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+      \header{Education}
+      \vspace{2mm}
+      \textbf{I.K. Gujral Punjab Technical University}\hfill Jalandhar, Punjab\\
+Computer Science Engineering B.Tech \hfill July 2019 - July 2023\\
+{\sl CGPA: 8.4}\\
+\vspace{2mm}
+%       \textbf{Saraswati Shishu Mandir}\hfill Muzaffarnagar\\
+% PCM Intermediate \hfill April 2016 - May 2018\\
+% {\sl Percentage: 83.4\%}\\
+% \vspace{4mm}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    %
+    %     Honors
+    %
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\header{Honors \& Awards}
+      \vspace{2mm}
+      • Worked as Subject Expert of Computer Science at Chegg.\\
+\vspace*{1mm}
+      • Got \textbf{Global Rank 2464 in TCS Code Vita} Season-10\\
+\vspace*{1mm}
+
+    \ 
+    \end{document}
